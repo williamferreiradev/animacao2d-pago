@@ -11,7 +11,7 @@ Open-source toolkit for making **vertical animated series** (TikTok, Reels, YouT
 | `CLAUDE.md` | The manual Claude Code reads automatically when you open the folder. |
 
 ## Quick start
-1. Install Python 3, FFmpeg and Playwright (`pip install playwright && playwright install chromium`).
+1. Install Python 3.9+ and FFmpeg, then: `pip install playwright pillow numpy faster-whisper` and `playwright install chromium` (faster-whisper is only needed to time a recorded narration). Run `python .claude/skills/serie-shorts/scripts/checar_ambiente.py` to check your machine. Works on CPU (libx264); an NVIDIA GPU (NVENC) is used automatically when available and renders faster.
 2. Open this folder in Claude Code and type `Começar` (or "Start"). It asks 8 questions, one at a time.
 
 Test the example (narration is optional):
