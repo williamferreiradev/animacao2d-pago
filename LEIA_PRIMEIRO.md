@@ -2,7 +2,7 @@
 
 Crie uma **série animada vertical** (TikTok, Reels, Shorts, Facebook) em que **o público decide** o próximo episódio comentando 1 ou 2. Tudo é desenhado em código pelo Claude: sem gerador de vídeo e sem imagem de banco. A **bíblia** da série trava a continuidade: o machucado não some, ninguém some do lugar e as regras do mundo não mudam.
 
-**Você precisa de:** Claude Code (plano Pro ou maior), um computador com Chrome e uns 5 GB livres.
+**Você precisa de:** Claude Code (plano Pro ou maior), **Python 3.9 ou mais novo** (python.org), um computador com Chrome e uns 5 GB livres. O resto (FFmpeg, Playwright etc.) o Claude confere e instala **com a sua permissão**.
 
 ## Instalar (2 minutos)
 1. **Descompacte** esta pasta num lugar fácil, por exemplo `Documentos/minha-serie`.
