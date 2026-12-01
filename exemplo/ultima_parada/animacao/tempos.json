@@ -1,0 +1,362 @@
+[
+{
+"p": "p01",
+"tipo": "close",
+"lugar": "ônibus",
+"acao": "Olho do Will abre de repente (piscada lenta → arregala); reflexo laranja do pisca-alerta piscando no vidro da janela; cortininha balançando.",
+"t0": 0.0,
+"wi": 0,
+"t1": 1.36,
+"fala": "Você acorda"
+},
+{
+"p": "p02",
+"tipo": "geral",
+"lugar": "estrada",
+"acao": "De fora: o ônibus leito parado no acostamento da serra, neblina, pisca-alerta laranja batendo no mato; câmera recua devagar (pull).",
+"t0": 1.36,
+"wi": 2,
+"t1": 5.08,
+"fala": "e o ônibus está parado no meio da serra."
+},
+{
+"p": "p03",
+"tipo": "inserto",
+"lugar": "painel",
+"acao": "Painel tremendo: ponteiro do conta-giros vibrando em marcha lenta, chaveiro balançando na chave no contato. Ronco grave.",
+"t0": 5.08,
+"wi": 11,
+"t1": 6.9,
+"fala": "O motor ligado."
+},
+{
+"p": "p04",
+"tipo": "medio",
+"lugar": "ônibus",
+"acao": "Travelling lento pelo corredor até a cabine: banco do motorista VAZIO, cinto solto balançando, volante parado.",
+"t0": 6.9,
+"wi": 14,
+"t1": 10.26,
+"fala": "O banco do motorista, vazio."
+},
+{
+"p": "p05",
+"tipo": "inserto",
+"lugar": "painel",
+"acao": "Relógio digital do painel 03:10 piscando os dois pontos. HUD entra: DIA 1 · 03:10 · SERRA.",
+"t0": 10.26,
+"wi": 19,
+"t1": 12.18,
+"fala": "Três e dez da manhã."
+},
+{
+"p": "p06",
+"tipo": "aberto",
+"lugar": "ônibus",
+"acao": "Pan lateral pelo corredor na luz âmbar: Dona Cida dormindo com o terço no pulso esquerdo e a sacola no colo; Kauã de boné; silhuetas.",
+"t0": 12.18,
+"wi": 24,
+"t1": 14.2,
+"fala": "Todo mundo dormindo."
+},
+{
+"p": "p07",
+"tipo": "medio",
+"lugar": "ônibus",
+"acao": "Porta sanfonada da frente ABERTA; neblina entrando pelo degrau, rolando no chão.",
+"t0": 14.2,
+"wi": 27,
+"t1": 16.54,
+"fala": "A porta da frente está aberta."
+},
+{
+"p": "p08",
+"tipo": "inserto",
+"lugar": "painel",
+"acao": "Rádio AM no painel: ponteiro tremendo, faixas de chiado (ondas) na tela.",
+"t0": 16.54,
+"wi": 33,
+"t1": 18.72,
+"fala": "No rádio, só chiado."
+},
+{
+"p": "p09",
+"tipo": "close",
+"lugar": "ônibus",
+"acao": "Will franze a testa e inclina a cabeça para ouvir (gesto em fases); luz âmbar no rosto, reflexo nos óculos.",
+"t0": 18.72,
+"wi": 37,
+"t1": 22.9,
+"fala": "E uma voz cortada falando em gente atacando gente."
+},
+{
+"p": "p10",
+"tipo": "inserto",
+"lugar": "ônibus",
+"acao": "Caixinha de som na mão direita do Kauã: LED azul piscando na batida, notinhas saindo.",
+"t0": 22.9,
+"wi": 46,
+"t1": 24.66,
+"fala": "Na caixinha de som do menino da frente,"
+},
+{
+"p": "p11",
+"tipo": "medio",
+"lugar": "ônibus",
+"acao": "Kauã dormindo de boca aberta, cabeça encostada na janela; Will passa o olho nele.",
+"t0": 24.66,
+"wi": 54,
+"t1": 27.78,
+"fala": "ainda toca um forró baixinho."
+},
+{
+"p": "p12",
+"tipo": "aberto",
+"lugar": "ônibus",
+"acao": "Will se levanta da poltrona 7 em fases (mão no encosto da frente, empurra, de pé, ajeita a mochila) e anda pelo corredor rumo à frente, a mão passando de encosto em encosto; câmera acompanha (travelling).",
+"t0": 27.78,
+"wi": 59,
+"t1": 30.54,
+"fala": "Você levanta e anda pelo corredor."
+},
+{
+"p": "p14",
+"tipo": "inserto",
+"lugar": "para-brisa",
+"acao": "POV pelo para-brisa: cone amarelo do farol na neblina; lá na frente, uma silhueta de pé.",
+"t0": 30.54,
+"wi": 65,
+"t1": 31.92,
+"fala": "Na luz do farol,"
+},
+{
+"p": "p15",
+"tipo": "close",
+"lugar": "ônibus",
+"acao": "Will se inclina sobre o painel, olhos apertados; o farol reflete nos óculos.",
+"t0": 31.92,
+"wi": 69,
+"t1": 35.14,
+"fala": "você vê o Seu Tonho, o motorista."
+},
+{
+"p": "p16",
+"tipo": "aberto",
+"lugar": "estrada",
+"acao": "De fora, lateral: o ônibus à esquerda, o Seu Tonho no acostamento a ~30% da altura, mato alto, placa verde de rodovia.",
+"t0": 35.14,
+"wi": 76,
+"t1": 36.9,
+"fala": "Ele está no acostamento."
+},
+{
+"p": "p17",
+"tipo": "medio",
+"lugar": "estrada",
+"acao": "Seu Tonho de costas, ombros caídos, camisa azul da viação; neblina passando.",
+"t0": 36.9,
+"wi": 80,
+"t1": 38.62,
+"fala": "De costas."
+},
+{
+"p": "p18",
+"tipo": "inserto",
+"lugar": "estrada",
+"acao": "Lanterna caída no capim, ACESA, feixe deitado iluminando a neblina.",
+"t0": 38.62,
+"wi": 82,
+"t1": 42.08,
+"fala": "A lanterna dele, acesa, caída no mato."
+},
+{
+"p": "p19",
+"tipo": "medio",
+"lugar": "ônibus",
+"acao": "Will no primeiro degrau, mão no corrimão, a outra em concha perto da boca, sussurrando.",
+"t0": 42.08,
+"wi": 89,
+"t1": 43.86,
+"fala": "Você chama baixinho."
+},
+{
+"p": "p20",
+"tipo": "aberto",
+"lugar": "estrada",
+"acao": "SILÊNCIO (0,8 s): o Tonho imóvel no farol; só a neblina mexe.",
+"t0": 43.86,
+"wi": 92,
+"t1": 45.32,
+"fala": "Ele não responde."
+},
+{
+"p": "p21",
+"tipo": "medio",
+"lugar": "estrada",
+"acao": "Tonho balança de um lado pro outro, braços moles.",
+"t0": 45.32,
+"wi": 95,
+"t1": 47.02,
+"fala": "Só balança o corpo."
+},
+{
+"p": "p22",
+"tipo": "detalhe",
+"lugar": "estrada",
+"acao": "Close no sapato preto arrastando no cascalho (som de cascalho).",
+"t0": 47.02,
+"wi": 99,
+"t1": 50.1,
+"fala": "Aí dá um passo. Bem devagar."
+},
+{
+"p": "p23",
+"tipo": "aberto",
+"lugar": "estrada",
+"acao": "Tonho arrasta o pé pela beira da estrada, BEM devagar, ainda de costas pro ônibus (zumbi lento, nunca corre; só vira pra luz no p34).",
+"t0": 50.1,
+"wi": 105,
+"t1": 51.82,
+"fala": "Arrastando o pé."
+},
+{
+"p": "p24",
+"tipo": "medio",
+"lugar": "ônibus",
+"acao": "Will vira a cabeça para dentro do ônibus (gesto em fases), ainda no degrau.",
+"t0": 51.82,
+"wi": 108,
+"t1": 53.42,
+"fala": "Lá do fundo do ônibus,"
+},
+{
+"p": "p25",
+"tipo": "aberto",
+"lugar": "ônibus",
+"acao": "Fundo do ônibus escuro, luz vermelha da saída de emergência; silhueta curvada se sacudindo.",
+"t0": 53.42,
+"wi": 113,
+"t1": 55.48,
+"fala": "alguém começa a tossir."
+},
+{
+"p": "p26",
+"tipo": "close",
+"lugar": "ônibus",
+"acao": "Homem da poltrona 40 na sombra, tossindo, ombros sacudindo; boné escuro.",
+"t0": 55.48,
+"wi": 117,
+"t1": 58.14,
+"fala": "Uma tosse funda, que não para."
+},
+{
+"p": "p27",
+"tipo": "medio",
+"lugar": "ônibus",
+"acao": "Jéssica (poltrona 2, junto da escada) abre os olhos e se endireita.",
+"t0": 58.14,
+"wi": 123,
+"t1": 61.04,
+"fala": "A moça de uniforme de hospital acorda"
+},
+{
+"p": "p28",
+"tipo": "close",
+"lugar": "ônibus",
+"acao": "A mão da Jéssica pega o antebraço do Will DE VERDADE (IK, a mão vai até o braço e aperta); o Will se assusta.",
+"t0": 61.04,
+"wi": 130,
+"t1": 62.6,
+"fala": "e segura o seu braço."
+},
+{
+"p": "p29",
+"tipo": "close",
+"lugar": "ônibus",
+"acao": "Jéssica se inclina perto do ouvido do Will, olhando para o fundo.",
+"t0": 62.6,
+"wi": 135,
+"t1": 64.08,
+"fala": "Ela sussurra:"
+},
+{
+"p": "p30",
+"tipo": "inserto",
+"lugar": "ônibus",
+"acao": "Plaquinha \"40\" no bagageiro, iluminada pela luz vermelha.",
+"t0": 64.08,
+"wi": 137,
+"t1": 65.48,
+"fala": "o homem da poltrona quarenta"
+},
+{
+"p": "p31",
+"tipo": "inserto",
+"lugar": "ônibus",
+"acao": "Antebraço ESQUERDO com faixa encardida e mancha; a mão tremendo.",
+"t0": 65.48,
+"wi": 142,
+"t1": 67.54,
+"fala": "tá com o braço enfaixado."
+},
+{
+"p": "p32",
+"tipo": "medio",
+"lugar": "ônibus",
+"acao": "Will olha para o fundo, depois para a porta (cabeça vira em fases); a Jéssica ainda segura o braço dele.",
+"t0": 67.54,
+"wi": 147,
+"t1": 70.04,
+"fala": "Disse que foi mordida de cachorro."
+},
+{
+"p": "p33",
+"tipo": "aberto",
+"lugar": "estrada",
+"acao": "Tonho de costas na neblina do farol; SILÊNCIO 1 s; câmera aproxima devagar.",
+"t0": 70.04,
+"wi": 153,
+"t1": 71.56,
+"fala": "Lá fora, o Seu Tonho"
+},
+{
+"p": "p34",
+"tipo": "close",
+"lugar": "estrada",
+"acao": "CORTE SECO: o rosto do Tonho vira devagar para a luz; olho esbranquiçado só de relance; grave pesado + tremor.",
+"t0": 71.56,
+"wi": 158,
+"t1": 73.82,
+"fala": "vira o rosto pra luz."
+},
+{
+"p": "p35",
+"tipo": "cartao",
+"lugar": "ônibus",
+"acao": "Will no degrau olhando para fora + cartão 1 DESCER E AJUDAR.",
+"t0": 73.82,
+"wi": 163,
+"t1": 77.96,
+"fala": "Opção um: descer e ver o que o Seu Tonho tem."
+},
+{
+"p": "p36",
+"tipo": "cartao",
+"lugar": "ônibus",
+"acao": "Mão do Will perto do botão da porta no painel + cartão 2 FECHAR A PORTA.",
+"t0": 77.96,
+"wi": 174,
+"t1": 82.06,
+"fala": "Opção dois: fechar a porta e acordar todo mundo."
+},
+{
+"p": "p37",
+"tipo": "cartao",
+"lugar": "ônibus",
+"acao": "Os dois cartões lado a lado pulsando; COMENTA 1 OU 2.",
+"t0": 82.06,
+"wi": 183,
+"t1": 86.86,
+"fala": "Comenta um ou dois. A mais votada continua."
+}
+]

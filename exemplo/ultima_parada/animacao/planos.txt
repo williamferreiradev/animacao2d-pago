@@ -1,0 +1,38 @@
+# EP01 "O banco vazio" · id|âncora (primeiras palavras do plano)|tipo|lugar|ação
+# Poltronas (uma por fileira): Jéssica 2 (fil.1, junto da escada) · Kauã 5 (fil.2) · Will 9 (fil.3) · Dona Cida 13 (fil.4) · Homem 40 (fil.10)
+p01|Você acorda|close|ônibus|Olho do Will abre de repente (piscada lenta → arregala); reflexo laranja do pisca-alerta piscando no vidro da janela; cortininha balançando.
+p02|e o ônibus está|geral|estrada|De fora: o ônibus leito parado no acostamento da serra, neblina, pisca-alerta laranja batendo no mato; câmera recua devagar (pull).
+p03|O motor ligado|inserto|painel|Painel tremendo: ponteiro do conta-giros vibrando em marcha lenta, chaveiro balançando na chave no contato. Ronco grave.
+p04|O banco do motorista|medio|ônibus|Travelling lento pelo corredor até a cabine: banco do motorista VAZIO, cinto solto balançando, volante parado.
+p05|Três e dez|inserto|painel|Relógio digital do painel 03:10 piscando os dois pontos. HUD entra: DIA 1 · 03:10 · SERRA.
+p06|Todo mundo dormindo|aberto|ônibus|Pan lateral pelo corredor na luz âmbar: Dona Cida dormindo com o terço no pulso esquerdo e a sacola no colo; Kauã de boné; silhuetas.
+p07|A porta da frente|medio|ônibus|Porta sanfonada da frente ABERTA; neblina entrando pelo degrau, rolando no chão.
+p08|No rádio|inserto|painel|Rádio AM no painel: ponteiro tremendo, faixas de chiado (ondas) na tela.
+p09|E uma voz cortada|close|ônibus|Will franze a testa e inclina a cabeça para ouvir (gesto em fases); luz âmbar no rosto, reflexo nos óculos.
+p10|Na caixinha de som|inserto|ônibus|Caixinha de som na mão direita do Kauã: LED azul piscando na batida, notinhas saindo.
+p11|ainda toca um forró|medio|ônibus|Kauã dormindo de boca aberta, cabeça encostada na janela; Will passa o olho nele.
+p12|Você levanta|aberto|ônibus|Will se levanta da poltrona 7 em fases (mão no encosto da frente, empurra, de pé, ajeita a mochila) e anda pelo corredor rumo à frente, a mão passando de encosto em encosto; câmera acompanha (travelling).
+p14|Na luz do farol|inserto|para-brisa|POV pelo para-brisa: cone amarelo do farol na neblina; lá na frente, uma silhueta de pé.
+p15|você vê o Seu|close|ônibus|Will se inclina sobre o painel, olhos apertados; o farol reflete nos óculos.
+p16|Ele está no acostamento|aberto|estrada|De fora, lateral: o ônibus à esquerda, o Seu Tonho no acostamento a ~30% da altura, mato alto, placa verde de rodovia.
+p17|De costas|medio|estrada|Seu Tonho de costas, ombros caídos, camisa azul da viação; neblina passando.
+p18|A lanterna dele|inserto|estrada|Lanterna caída no capim, ACESA, feixe deitado iluminando a neblina.
+p19|Você chama baixinho|medio|ônibus|Will no primeiro degrau, mão no corrimão, a outra em concha perto da boca, sussurrando.
+p20|Ele não responde|aberto|estrada|SILÊNCIO (0,8 s): o Tonho imóvel no farol; só a neblina mexe.
+p21|Só balança o corpo|medio|estrada|Tonho balança de um lado pro outro, braços moles.
+p22|Aí dá um passo|detalhe|estrada|Close no sapato preto arrastando no cascalho (som de cascalho).
+p23|Arrastando o pé|aberto|estrada|Tonho arrasta o pé pela beira da estrada, BEM devagar, ainda de costas pro ônibus (zumbi lento, nunca corre; só vira pra luz no p34).
+p24|Lá do fundo|medio|ônibus|Will vira a cabeça para dentro do ônibus (gesto em fases), ainda no degrau.
+p25|alguém começa a tossir|aberto|ônibus|Fundo do ônibus escuro, luz vermelha da saída de emergência; silhueta curvada se sacudindo.
+p26|Uma tosse funda|close|ônibus|Homem da poltrona 40 na sombra, tossindo, ombros sacudindo; boné escuro.
+p27|A moça de uniforme|medio|ônibus|Jéssica (poltrona 2, junto da escada) abre os olhos e se endireita.
+p28|e segura o seu|close|ônibus|A mão da Jéssica pega o antebraço do Will DE VERDADE (IK, a mão vai até o braço e aperta); o Will se assusta.
+p29|Ela sussurra|close|ônibus|Jéssica se inclina perto do ouvido do Will, olhando para o fundo.
+p30|o homem da poltrona|inserto|ônibus|Plaquinha "40" no bagageiro, iluminada pela luz vermelha.
+p31|tá com o braço|inserto|ônibus|Antebraço ESQUERDO com faixa encardida e mancha; a mão tremendo.
+p32|Disse que foi|medio|ônibus|Will olha para o fundo, depois para a porta (cabeça vira em fases); a Jéssica ainda segura o braço dele.
+p33|Lá fora|aberto|estrada|Tonho de costas na neblina do farol; SILÊNCIO 1 s; câmera aproxima devagar.
+p34|vira o rosto|close|estrada|CORTE SECO: o rosto do Tonho vira devagar para a luz; olho esbranquiçado só de relance; grave pesado + tremor.
+p35|Opção um|cartao|ônibus|Will no degrau olhando para fora + cartão 1 DESCER E AJUDAR.
+p36|Opção dois|cartao|ônibus|Mão do Will perto do botão da porta no painel + cartão 2 FECHAR A PORTA.
+p37|Comenta um|cartao|ônibus|Os dois cartões lado a lado pulsando; COMENTA 1 OU 2.
